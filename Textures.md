@@ -14,4 +14,4 @@ Eventually, there will be a system of functions to procedurally generate and mov
 
 These textures were generated from the original java version:
 
-![Textures](https://i.ibb.co/Z647ZtL/M4-KC-Textures.png)
+![Textures](textures.png)

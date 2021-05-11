@@ -12,6 +12,8 @@ M4KC uses keyboard and mouse controls.
    D   | Strafe right
  Space | Jump
   ESC  | Pause
+  F1   | Toggle HUD
+  F3   | Toggle debug screen
 
 ## Mouse
 There are two ways to use the mouse, available in the options menu.

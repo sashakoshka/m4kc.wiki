@@ -10,10 +10,14 @@ M4KC uses keyboard and mouse controls.
    S   | Move backward
    A   | Strafe left
    D   | Strafe right
+   E   | Enter inventory
+   F   | Swap with offhand
  Space | Jump
   ESC  | Pause
   F1   | Toggle HUD
+  F2   | Take screenshot (saves to ./screenshot.bmp)
   F3   | Toggle debug screen
+  F4   | Enter advanced debug menu
 
 ## Mouse
 There are two ways to use the mouse, available in the options menu.

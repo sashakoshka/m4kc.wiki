@@ -25,6 +25,4 @@ The game is based on blocks. There are several different types.
 
 ## Future plans
 
-Eventually, the system will be brought up to [this standard](https://www.minecraftforum.net/forums/minecraft-java-edition/discussion/114963-all-item-block-ids-in-one-place).
-
 Future block textures will be created by procedural generation, just as they are now.

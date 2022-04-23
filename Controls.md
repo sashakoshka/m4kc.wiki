@@ -18,6 +18,15 @@ M4KC uses keyboard and mouse controls.
   F2   | Take screenshot (saves to ./screenshot.bmp)
   F3   | Toggle debug screen
   F4   | Enter advanced debug menu
+  1    | Select hotbar slot 1
+  2    | Select hotbar slot 2
+  3    | Select hotbar slot 3
+  4    | Select hotbar slot 4
+  5    | Select hotbar slot 5
+  6    | Select hotbar slot 6
+  7    | Select hotbar slot 7
+  8    | Select hotbar slot 8
+  9    | Select hotbar slot 9
 
 ## Mouse
 There are two ways to use the mouse, available in the options menu.

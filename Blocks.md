@@ -17,7 +17,7 @@ The game is based on blocks. There are several different types.
   8 | Leaves
   9 | Cobblestone
  10 | Water
- 11 | Dirt
+ 11 | Tall grass
  12 | Dirt
  13 | Dirt
  14 | Player head
@@ -73,7 +73,7 @@ A block of gravel.
 
 ID: 7
 
-A wooden log. Can be harvested from naturally occuring trees.
+A wooden log. Can be harvested from naturally occurring trees.
 
 ### Leaves
 
@@ -95,6 +95,13 @@ ID: 10
 A block of water. This block currently cannot be swam through, and it does not
 occur naturally. At some point, bodies of water will be implemented and water
 will occur in them.
+
+### Tall grass
+
+ID: 11
+
+A block of tall grass. This can be walked through, and generates naturally on
+top of grass blocks.
 
 ### Player head
 

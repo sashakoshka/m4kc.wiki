@@ -15,7 +15,7 @@ M4KC uses keyboard and mouse controls.
  Space | Jump
   ESC  | Pause
   F1   | Toggle HUD
-  F2   | Take screenshot (saves to ./screenshot.bmp)
+  F2   | Take screenshot (saves to ~/.m4kc/screenshots/)
   F3   | Toggle debug screen
   F4   | Enter advanced debug menu
   1    | Select hotbar slot 1

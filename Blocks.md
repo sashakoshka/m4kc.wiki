@@ -22,6 +22,7 @@ The game is based on blocks. There are several different types.
  13 | Dirt
  14 | Player head
  15 | Player body
+255 | Nil block
 
 ## All blocks by name
 
@@ -116,6 +117,12 @@ ID: 15
 
 A player body. This block is unobtainable, and in the future, will be used to
 display other players in a multiplayer world.
+
+### Nil block
+
+ID: 255
+
+This block should not be deliberately placed anywhere. It is returned by `World_getBlock()` when the block could not be found. This block has no texture but will appear solid red.
 
 ## Using blocks IDs in code
 

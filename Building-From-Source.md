@@ -31,7 +31,7 @@ A module is defined as a `.c` file. When building the program, the build script 
 
 Adding `small` as an argument to the end of the command will build the minified release version.
 
-Note: there is currently a bug in the build script where if a header is modified, the modules that include that header won't be rebuilt. This causes random crashes and bugs. This issue will be fixed eventually, but in the meantime, the codebase is small enough that running `./build.sh` every time a definition in a header file is altered is not that big of a deal.
+Note: there is currently a bug in the build script where if a header is modified, the modules that include that header won't be rebuilt. This causes random crashes and bugs. This issue will be fixed eventually, but for now, the codebase is small enough that running `./build.sh redo` every time a definition in a header file is altered is not that big of a deal.
 
 `build.sh` should be fully POSIX compliant, and not contain any bash-isms.
 
